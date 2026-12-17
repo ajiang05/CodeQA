@@ -216,3 +216,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# CodeQA local indexes, model cache, and benchmark checkouts
+.codeqa/

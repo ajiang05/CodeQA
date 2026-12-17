@@ -1,25 +1,13 @@
-# Chunking
-# (uses Python stdlib `ast` module — no extra install needed)
-
-# Lexical retrieval
-rank-bm25
-
-# Dense retrieval
-sentence-transformers
-faiss-cpu
-
-# Reranking
-# (cross-encoder is included in sentence-transformers)
-
-# LLM generation
-anthropic
-
-# API
-fastapi
-uvicorn
-
-# CLI
-typer
-
-# Testing
-pytest
+# Versions used for local validation; CPU inference is the default.
+rank-bm25==0.2.2
+sentence-transformers==5.6.0
+transformers==5.13.0
+torch==2.12.1
+faiss-cpu==1.14.3
+numpy==2.5.1
+anthropic==0.116.0
+fastapi==0.139.0
+uvicorn==0.50.2
+typer==0.26.8
+pytest==9.1.1
+httpx==0.28.1

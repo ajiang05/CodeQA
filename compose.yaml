@@ -1,0 +1,11 @@
+services:
+  codeqa:
+    build: .
+    ports:
+      - "127.0.0.1:8000:8000"
+    volumes:
+      - ./.codeqa:/app/.codeqa
+    environment:
+      CODEQA_INDEX: /app/.codeqa/index
+      ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY:-}
+      CODEQA_LLM_MODEL: ${CODEQA_LLM_MODEL:-}
